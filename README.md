@@ -1,8 +1,25 @@
+## 🌐 Live Demo
+https://finance-dashboard-ui-zeta-coral.vercel.app/
+
+
 # 💳 Finance Dashboard
 
-A clean and interactive finance dashboard built with **React + Vite** for tracking personal financial activity.
+A modern and responsive Finance Dashboard built using React and Vite.  
+It allows users to track income, expenses, and financial trends with interactive charts, role-based access, and insightful analytics.
 
 ---
+
+## Screanshots
+
+### Dashboard Overview
+![Dashboard](./Screenshots/dashboard.png)
+
+### Transactions Section
+![Transactions](./Screenshots/Insights&Transactions.png)
+
+### Dashboard Overview
+![Dashboard](./Screenshots/dashboardinwhitetheme.png)
+
 
 ## 🚀 Setup & Run
 
@@ -97,11 +114,11 @@ src/
 
 ## 🛠 Tech Stack
 
-- **React 18** + **Vite 5**
-- **Recharts** — Charts
-- **React Context** — State management
-- **Plain CSS** with CSS variables — Styling & theming
-- **localStorage** — Data persistence
+- **React 18 + Vite 5** — Fast development environment
+- **Recharts** — Data visualization
+- **React Context API** — State management
+- **CSS Variables** — Theming & responsiveness
+- **localStorage** — Persistent state
 
 ---
 
@@ -110,3 +127,12 @@ src/
 - Data is mock/static; no backend required
 - "Current date" is treated as April 5, 2026 for monthly comparisons
 - Balance Trend chart uses static historical data (not computed from transactions) to show a realistic trend
+
+
+## 🎯 Purpose
+
+This project was built as part of a frontend assignment to demonstrate:
+- UI/UX design skills
+- Component-based architecture
+- State management
+- Data visualization
